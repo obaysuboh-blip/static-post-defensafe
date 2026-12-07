@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Post Command</title>
+<meta name="color-scheme" content="light dark">
+<script src="theme.js"></script><script src="pwa.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css" integrity="sha384-uIZNAcoEHVWMk8LrCSX95DJk6FQzH6zG00LQC9BykRY1UKKpkDzDhbDLYQ1Ho3mI" crossorigin="anonymous">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f0d0e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Post Command"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="top">
+  <div class="brand"><img class="logo lt" src="logo-black.png" alt="Defensafe"><img class="logo dk" src="logo-dark.png" alt="Defensafe"><b id="appName"></b></div>
+  <nav id="nav"></nav>
+  <div class="tools">
+    <span id="who" class="mut"></span>
+    <select id="roleSel" aria-label="role"></select>
+    <div class="tbtns">
+      <button id="helpBtn" class="ghost" aria-haspopup="dialog"></button>
+      <button id="themeBtn" class="ghost" aria-label="Theme"></button>
+      <button id="langBtn" class="ghost"></button>
+      <button id="outBtn" class="ghost" hidden></button>
+    </div>
+  </div>
+</aside>
+<div id="stage">
+<div id="sampleBar" hidden></div>
+<main>
+  <section id="v-map" hidden>
+    <aside id="side"></aside>
+    <div id="map"></div>
+  </section>
+  <section id="v-other" hidden></section>
+  <section id="v-checkin" hidden></section>
+  <section id="v-login" hidden></section>
+</main>
+</div>
+<nav id="tabbar" hidden></nav>
+<div id="drawer" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast" role="status"></div>
+<div id="print"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha384-SIh+qcEBNMda8tT+rx66aCBuWtVYMVzRABqhK4eeQh4pjDHoRdVx8nYU4LQ5eGzI" crossorigin="anonymous"></script>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script>
+<script src="i18n.js"></script>
+<script src="data.js"></script>
+<script src="remote.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

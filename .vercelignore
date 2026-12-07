@@ -1,0 +1,12 @@
+.env*
+.vercel
+_t*.html
+supabase
+helper-templates
+_backup_pre_redesign
+tools
+GO-LIVE.md
+demo
+REVIEW-2026-11-22.md
+php
+dist-php
